@@ -1,0 +1,33 @@
+.divForm {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+    .container {
+        font-size: 3em;
+        margin: 0 0 1em 0;
+    }
+        .container p {
+            margin: 10px;
+        }
+        .inputContainer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+            .inputContainer input {
+                font-size: 3rem;
+                width: 2em;
+                margin: 0 0.5em 0 0.5em;
+            }
+
+    .divForm form button {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: calc(5vh + 2vw);
+    }
