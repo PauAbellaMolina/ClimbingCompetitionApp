@@ -1,0 +1,21 @@
+.divBoulder {
+    display: flex;
+    flex-flow: row;
+    margin: 1em 0 1em 0;
+    width: 20em;
+    height: 3em;
+    background-color: gray;
+}
+    .divBoulder div {
+        display: flex;
+        width: 5em;
+        justify-content: center;
+        align-items: center;
+    }
+    .divBoulder button {
+        display: flex;
+        flex-grow: 1;
+        width: 5em;
+        justify-content: center;
+        align-items: center;
+    }
