@@ -1,12 +1,13 @@
-import React, { useState } from 'react'
+import React from 'react'
 import '../Styles/MainPage.css'
 import TimerComponent from '../Components/TimerComponent'
 import BouldersComponent from '../Components/BouldersComponent'
 
 function TopComponent() {
+    
     return (
         // <span>Score: </span>
-        <TimerComponent timeS={3} /> /*Instead of passing props, I'll pass the seconds state inputed by the user in the FormsPage*/
+        <TimerComponent />
     )
 }
 
@@ -25,7 +26,7 @@ function MainPage() {
                 <TopComponent />
             </div>
             <div className="bouldersComponent">
-                <BouldersComponent numBoulders={5} /> {/*Instead of passing props, I'll pass the number of boulders state inputed by the user in the FormsPage*/}
+                <BouldersComponent />
             </div>
             <BottomComponent />
         </div>
